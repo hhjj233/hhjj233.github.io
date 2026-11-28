@@ -52,7 +52,7 @@ redirect_from:
     {% endfor %}
     {% assign paper_news = cv.publications | where: 'news', true %}
     {% for publication in paper_news %}
-      {% capture entry %}{{ publication.releaseDate }}§<li><span class="news-date">[{{ publication.releaseDate | slice: 0, 7 | replace: '-', '.' }}]</span> {% if publication.status == 'Preprint' %}New preprint:{% else %}Published in <em>{{ publication.publisher }}</em>:{% endif %} <a href="{{ publication.website | escape }}">{{ publication.name }}</a>.</li>{% endcapture %}
+      {% capture entry %}{{ publication.releaseDate }}§<li><span class="news-date">[{{ publication.releaseDate | slice: 0, 7 | replace: '-', '.' }}]</span> {% if publication.status == 'Preprint' %}New preprint:{% else %}Published in <em>{{ publication.publisher }}</em>:{% endif %} <a href="{{ publication.website | escape }}">{{ publication.name }}</a>{% assign last_char = publication.name | slice: -1 %}{% unless last_char == "?" or last_char == "!" or last_char == "." %}.{% endunless %}</li>{% endcapture %}
       {% assign news_items = news_items | push: entry %}
     {% endfor %}
     {% assign news_items = news_items | sort | reverse %}
