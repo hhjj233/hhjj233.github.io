@@ -94,9 +94,10 @@
       "id": "testing",
       "label": "Safety testing",
       "name": "Calibrated safety testing",
-      "description": "Generating corner-case scenarios whose adversity is set as a percentile of the natural risk in the same traffic context.",
+      "description": "Calibrating generated driving scenarios against real traffic: corner cases set at a chosen percentile of natural risk, and world-model futures checked against real-world odds.",
       "examples": [
-        "corner-percentile"
+        "corner-percentile",
+        "drive-odds-bench"
       ]
     },
     {
@@ -134,6 +135,32 @@
   ],
   "references": [],
   "publications": [
+    {
+      "id": "drive-odds-bench",
+      "featured": true,
+      "topics": [
+        "testing"
+      ],
+      "shortName": "DriveOddsBench",
+      "summary": "A pre-registered benchmark testing whether driving video world models sample futures in proportion to real-world odds, using the rank of the real future among the generated ones.",
+      "name": "DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?",
+      "authors": [
+        "Jiaxi Liu",
+        "Keshu Wu",
+        "Bin Ran",
+        "Xiaopeng Li"
+      ],
+      "releaseDate": "2026-11-22",
+      "publisher": "arXiv",
+      "status": "Preprint",
+      "website": "https://arxiv.org/abs/2611.29275",
+      "arxiv": "2611.29275",
+      "project": "https://hhjj233.github.io/DriveOddsBench-page/",
+      "code": "https://github.com/hhjj233/DriveOddsBench",
+      "news": true,
+      "image": "/images/publications/drive-odds-bench.webp",
+      "imageAlt": "Sixteen futures imagined by a driving world model compared with the future that really happened, from the project page's motivation video."
+    },
     {
       "id": "corner-percentile",
       "featured": true,
@@ -323,6 +350,79 @@
       "shortVenue": "TR-C 2026",
       "image": "/images/publications/vlm-mpc.webp",
       "imageAlt": "VLM-MPC architecture combining vision-language planning with model predictive control, extracted from Figure 1 of the preprint."
+    },
+    {
+      "id": "openpav",
+      "featured": false,
+      "topics": [],
+      "shortName": "OpenPAV",
+      "summary": "An open platform that collects data from production automated vehicles in a unified format and provides calibrated behavior models for simulation and performance evaluation.",
+      "name": "OpenPAV: An Open Platform for Production Automated Vehicle Data Collection and Performance Evaluation",
+      "authors": [
+        "Hang Zhou",
+        "Chengyuan Ma",
+        "Keke Long",
+        "Hangyu Li",
+        "Jiaxi Liu",
+        "Bofeng Cao",
+        "Zheng Li",
+        "Peng Zhang",
+        "Zhaohui Liang",
+        "Shixiao Liang",
+        "Yang Li",
+        "Zuduo Zheng",
+        "Danjue Chen",
+        "Xingan Kan",
+        "Xiaowei Shi",
+        "Ke Ma",
+        "Qianwen Li",
+        "Handong Yao",
+        "Yanbing Wang",
+        "Xuegang Ban",
+        "Jiaqi Ma",
+        "Jiawei Wang",
+        "Henry Liu",
+        "Yu Wang",
+        "Xiaopeng Li"
+      ],
+      "releaseDate": "2026-11",
+      "publisher": "IEEE Intelligent Transportation Systems Magazine",
+      "status": "Journal article",
+      "website": "https://doi.org/10.1109/mits.2026.3743070",
+      "doi": "10.1109/mits.2026.3743070",
+      "pages": "2-17",
+      "project": "https://openpav.github.io/OpenPAV/",
+      "code": "https://github.com/OpenPAV/OpenPAV",
+      "news": false,
+      "image": "/images/publications/openpav.webp",
+      "imageAlt": "OpenPAV's three steps of data collection, behavior modeling, and accelerated evaluation, from the project page.",
+      "shortVenue": "IEEE ITS Magazine 2026"
+    },
+    {
+      "id": "vrc-perception-optimization",
+      "featured": false,
+      "topics": [
+        "cooperation"
+      ],
+      "shortName": "Real-time collaborative perception",
+      "summary": "Adaptive optimization and real-time evaluation of vehicle-road collaborative perception algorithms.",
+      "name": "Adaptive optimization strategy and evaluation of vehicle-road collaborative perception algorithm in real-time settings",
+      "authors": [
+        "Jiaxi Liu",
+        "Bolin Gao",
+        "Wei Zhong",
+        "Yanbo Lu",
+        "Shuo Han"
+      ],
+      "releaseDate": "2024-12",
+      "publisher": "Computers and Electrical Engineering",
+      "status": "Journal article",
+      "website": "https://doi.org/10.1016/j.compeleceng.2024.109785",
+      "doi": "10.1016/j.compeleceng.2024.109785",
+      "volume": "120",
+      "pages": "109785",
+      "news": false,
+      "shortVenue": "Comput. Electr. Eng. 2024"
     },
     {
       "id": "pi-koopman",
