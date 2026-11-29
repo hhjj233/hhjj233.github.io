@@ -159,7 +159,9 @@
       "code": "https://github.com/hhjj233/DriveOddsBench",
       "news": true,
       "image": "/images/publications/drive-odds-bench.webp",
-      "imageAlt": "Sixteen futures imagined by a driving world model compared with the future that really happened, from the project page's motivation video."
+      "imageAlt": "Sixteen futures imagined by a driving world model compared with the future that really happened, from the project page's motivation video.",
+      "video": "/images/publications/videos/drive-odds-bench.mp4",
+      "videoPoster": "/images/publications/videos/drive-odds-bench-poster.webp"
     },
     {
       "id": "corner-percentile",
@@ -190,7 +192,8 @@
       "code": "https://github.com/hhjj233/P-control-SG",
       "news": true,
       "image": "/images/publications/corner-percentile.webp",
-      "imageAlt": "Planner-test renderings of one highway scene generated at requested risk percentiles p = 0.1, 0.5, and 0.9, from the project page."
+      "imageAlt": "Planner-test renderings of one highway scene generated at requested risk percentiles p = 0.1, 0.5, and 0.9, from the project page.",
+      "video": "/images/publications/videos/corner-percentile.mp4"
     },
     {
       "id": "sage",
@@ -219,7 +222,9 @@
       "project": "https://hhjj233.github.io/SAGE-page/",
       "news": true,
       "image": "/images/publications/sage.webp",
-      "imageAlt": "SAGE path predictions overlaid on nine ROADWork work-zone scenes from U.S. cities, from the project page."
+      "imageAlt": "SAGE path predictions overlaid on nine ROADWork work-zone scenes from U.S. cities, from the project page.",
+      "video": "/images/publications/videos/sage.mp4",
+      "videoPoster": "/images/publications/videos/sage-poster.webp"
     },
     {
       "id": "sra-cp",
@@ -320,6 +325,8 @@
       "news": false,
       "image": "/images/publications/cats-v2v.webp",
       "imageAlt": "CATS-V2V multi-view images, combined point cloud, and bird’s-eye-view annotations from the project website.",
+      "video": "/images/publications/videos/cats-v2v.mp4",
+      "videoPoster": "/images/publications/videos/cats-v2v-poster.webp",
       "shortVenue": "CVPR Findings 2026"
     },
     {

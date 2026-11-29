@@ -31,6 +31,17 @@
       .catch(() => { /* Keep the count hidden when it cannot be loaded. */ });
   }
 
+  // Publication videos: muted loops that play only while on screen, and never for reduced-motion users.
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  if (videos.length && !reduceMotion && 'IntersectionObserver' in window) {
+    const videoObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (entry.isIntersecting) entry.target.play().catch(() => { /* The poster stays if playback is blocked. */ });
+      else entry.target.pause();
+    }), { threshold: 0.25 });
+    videos.forEach((video) => videoObserver.observe(video));
+  }
+
   // Publications: switch between selected and all papers, and filter by research topic.
   const list = document.querySelector('[data-publication-list]');
   if (!list) return;

@@ -5,7 +5,7 @@
 <article class="publication-card{% if include.compact %} publication-card--compact{% endif %}" id="pub-{{ publication.id | escape }}" data-topics="{{ publication.topics | join: ' ' }}" data-featured="{{ publication.featured }}" data-featured-rank="{{ include.featured_rank }}" data-date-rank="{{ include.date_rank }}"{% if include.hidden %} hidden{% endif %}>
   {% unless include.compact %}
   <div class="publication-media">
-    {% if publication.image %}<a class="publication-media-link" href="{{ publication.website | escape }}" tabindex="-1" aria-hidden="true"><img src="{{ publication.image | relative_url }}" alt="{{ publication.imageAlt | escape }}" loading="lazy" decoding="async" width="210" height="128"></a>{% else %}<span class="publication-media-fallback" aria-hidden="true">{{ venue_label }}</span>{% endif %}
+    {% if publication.video %}<a class="publication-media-link" href="{{ publication.website | escape }}" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="{{ publication.videoPoster | default: publication.image | relative_url }}" width="210" height="128" data-autoplay><source src="{{ publication.video | relative_url }}" type="video/mp4"></video></a>{% elsif publication.image %}<a class="publication-media-link" href="{{ publication.website | escape }}" tabindex="-1" aria-hidden="true"><img src="{{ publication.image | relative_url }}" alt="{{ publication.imageAlt | escape }}" loading="lazy" decoding="async" width="210" height="128"></a>{% else %}<span class="publication-media-fallback" aria-hidden="true">{{ venue_label }}</span>{% endif %}
   </div>
   {% endunless %}
   <div class="publication-card-body">
