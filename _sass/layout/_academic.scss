@@ -134,6 +134,15 @@ html.no-js [data-js-only] { display: none !important; }
 .publication-media-link { width: 100%; display: flex; align-items: center; justify-content: center; }
 .publication-media img, .publication-media video { display: block; width: 100%; height: 128px; padding: 4px; object-fit: contain; background: transparent; }
 .publication-media-fallback { padding: 0 14px; color: #8a9692; font-family: var(--display-font); font-size: 19px; font-weight: 600; text-align: center; }
+/* Hovering a figure or video enlarges it over the text, only for mouse users on wide layouts. */
+@media (hover: hover) and (pointer: fine) and (min-width: 681px) {
+  .publication-media--zoom { position: relative; z-index: 1; --zoom: 2; transform-origin: left center; transition: transform 0.22s ease, box-shadow 0.22s ease; }
+  .publication-media--zoom:hover { z-index: 10; transform: scale(var(--zoom)); box-shadow: 0 5px 14px rgba(20, 35, 45, 0.22); transition-delay: 0.1s; }
+  html[data-theme="dark"] .publication-media--zoom:hover { box-shadow: 0 5px 14px rgba(0, 0, 0, 0.6); }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 681px) and (max-width: 1000px) {
+  .publication-media--zoom { --zoom: 1.6; }
+}
 .publication-card-body { min-width: 0; }
 .main-content .publication-card h3 { margin: 0 0 5px; color: var(--text); font-size: 18.5px; font-weight: 650; line-height: 1.38; }
 .publication-card h3 a { color: inherit; }
