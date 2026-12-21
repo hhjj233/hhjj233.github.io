@@ -729,7 +729,7 @@
       {
         "type": "Conference reviewer",
         "venues": [
-          "CVPR 2027"
+          "CVPR"
         ]
       },
       {
@@ -738,7 +738,8 @@
           "Journal of Urban Planning and Development",
           "Transportation Research Part E: Logistics and Transportation Review",
           "Artificial Intelligence Review",
-          "Expert Systems"
+          "Expert Systems",
+          "IEEE Transactions on Intelligent Vehicles"
         ]
       }
     ]
