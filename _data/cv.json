@@ -724,6 +724,25 @@
       "role": "Teaching Assistant"
     }
   ],
+  "service": {
+    "reviewer": [
+      {
+        "type": "Conference reviewer",
+        "venues": [
+          "CVPR 2027"
+        ]
+      },
+      {
+        "type": "Journal reviewer",
+        "venues": [
+          "Journal of Urban Planning and Development",
+          "Transportation Research Part E: Logistics and Transportation Review",
+          "Artificial Intelligence Review",
+          "Expert Systems"
+        ]
+      }
+    ]
+  },
   "news": [
     {
       "date": "2026-10-23",

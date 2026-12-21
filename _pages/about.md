@@ -102,3 +102,14 @@ redirect_from:
   </ul>
 </section>
 {% endif %}
+
+{% if cv.service.reviewer.size > 0 %}
+<section class="content-section" id="service" aria-labelledby="service-title">
+  <h2 id="service-title">Service</h2>
+  <ul class="news-list service-list">
+    {% for role in cv.service.reviewer %}
+    <li><strong>{{ role.type }}</strong>: {% for venue in role.venues %}<em>{{ venue }}</em>{% unless forloop.last %}; {% endunless %}{% endfor %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
